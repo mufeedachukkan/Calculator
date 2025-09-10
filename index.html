@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="./script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+
+  <body  class="bg-purple-200">
+    <div
+      class="text-center mt-25  mx-auto max-w-sm p-6 bg-white border border-gray-200 rounded-lg shadow-sm dark:bg-gray-800 dark:border-gray-700"
+    >
+     <input type="text" id="result" placeholder=""  class="mb-4 bg-purple-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500">
+
+     
+
+      <div class="grid grid-cols-4 gap-2">
+        <button
+          class="shadow-lg shadow-purple-500/50 dark:shadow-lg dark:shadow-purple-800/80 focus:outline-none text-white bg-purple-700 hover:bg-purple-800 focus:ring-4 focus:ring-purple-300 font-medium rounded-lg text-sm px-5 py-2.5 mb-2 dark:bg-purple-600 dark:hover:bg-purple-700 dark:focus:ring-purple-900"
+          type="button"
+          onclick="clearText()"
+        >
+          AC
+        </button>
+        <button
+          class="shadow-lg shadow-purple-500/50 dark:shadow-lg dark:shadow-purple-800/80 focus:outline-none text-white bg-purple-700 hover:bg-purple-800 focus:ring-4 focus:ring-purple-300 font-medium rounded-lg text-sm px-5 py-2.5 mb-2 dark:bg-purple-600 dark:hover:bg-purple-700 dark:focus:ring-purple-900"
+          type="button"
+          onclick="lastDigit()"
+        >
+          DEL
+        </button>
+        <button
+          class="shadow-lg shadow-purple-500/50 dark:shadow-lg dark:shadow-purple-800/80 focus:outline-none text-white bg-purple-700 hover:bg-purple-800 focus:ring-4 focus:ring-purple-300 font-medium rounded-lg text-sm px-5 py-2.5 mb-2 dark:bg-purple-600 dark:hover:bg-purple-700 dark:focus:ring-purple-900"
+          type="button"
+          onclick="displayNumber('%')"
+        >
+          %
+        </button>
+        <button
+          class="shadow-lg shadow-purple-500/50 dark:shadow-lg dark:shadow-purple-800/80 focus:outline-none text-white bg-purple-700 hover:bg-purple-800 focus:ring-4 focus:ring-purple-300 font-medium rounded-lg text-sm px-5 py-2.5 mb-2 dark:bg-purple-600 dark:hover:bg-purple-700 dark:focus:ring-purple-900"
+          type="button"
+          onclick="displayNumber('+')"
+        >
+          +
+        </button>
+
+        <button
+          class="shadow-lg shadow-purple-500/50 dark:shadow-lg dark:shadow-purple-800/80 focus:outline-none text-white bg-purple-700 hover:bg-purple-800 focus:ring-4 focus:ring-purple-300 font-medium rounded-lg text-sm px-5 py-2.5 mb-2 dark:bg-purple-600 dark:hover:bg-purple-700 dark:focus:ring-purple-900"
+          type="button"
+          onclick="displayNumber(7)"
+        >
+          7
+        </button>
+        <button
+          class="shadow-lg shadow-purple-500/50 dark:shadow-lg dark:shadow-purple-800/80 focus:outline-none text-white bg-purple-700 hover:bg-purple-800 focus:ring-4 focus:ring-purple-300 font-medium rounded-lg text-sm px-5 py-2.5 mb-2 dark:bg-purple-600 dark:hover:bg-purple-700 dark:focus:ring-purple-900"
+          type="button"
+          onclick="displayNumber(8)"
+        >
+          8
+        </button>
+        <button
+          class="shadow-lg shadow-purple-500/50 dark:shadow-lg dark:shadow-purple-800/80 focus:outline-none text-white bg-purple-700 hover:bg-purple-800 focus:ring-4 focus:ring-purple-300 font-medium rounded-lg text-sm px-5 py-2.5 mb-2 dark:bg-purple-600 dark:hover:bg-purple-700 dark:focus:ring-purple-900"
+          type="button"
+          onclick="displayNumber(9)"
+        >
+          9
+        </button>
+        <button
+          class="shadow-lg shadow-purple-500/50 dark:shadow-lg dark:shadow-purple-800/80 focus:outline-none text-white bg-purple-700 hover:bg-purple-800 focus:ring-4 focus:ring-purple-300 font-medium rounded-lg text-sm px-5 py-2.5 mb-2 dark:bg-purple-600 dark:hover:bg-purple-700 dark:focus:ring-purple-900"
+          type="button"
+          onclick="displayNumber('-')"
+        >
+          -
+        </button>
+
+        <button
+          class="shadow-lg shadow-purple-500/50 dark:shadow-lg dark:shadow-purple-800/80 focus:outline-none text-white bg-purple-700 hover:bg-purple-800 focus:ring-4 focus:ring-purple-300 font-medium rounded-lg text-sm px-5 py-2.5 mb-2 dark:bg-purple-600 dark:hover:bg-purple-700 dark:focus:ring-purple-900"
+          type="button"
+          onclick="displayNumber(4)"
+        >
+          4
+        </button>
+        <button
+          class="shadow-lg shadow-purple-500/50 dark:shadow-lg dark:shadow-purple-800/80 focus:outline-none text-white bg-purple-700 hover:bg-purple-800 focus:ring-4 focus:ring-purple-300 font-medium rounded-lg text-sm px-5 py-2.5 mb-2 dark:bg-purple-600 dark:hover:bg-purple-700 dark:focus:ring-purple-900"
+          type="button"
+          onclick="displayNumber(5)"
+        >
+          5
+        </button>
+        <button
+          class="shadow-lg shadow-purple-500/50 dark:shadow-lg dark:shadow-purple-800/80 focus:outline-none text-white bg-purple-700 hover:bg-purple-800 focus:ring-4 focus:ring-purple-300 font-medium rounded-lg text-sm px-5 py-2.5 mb-2 dark:bg-purple-600 dark:hover:bg-purple-700 dark:focus:ring-purple-900"
+          type="button"
+          onclick="displayNumber(6)"
+        >
+          6
+        </button>
+        <button
+          class="shadow-lg shadow-purple-500/50 dark:shadow-lg dark:shadow-purple-800/80 focus:outline-none text-white bg-purple-700 hover:bg-purple-800 focus:ring-4 focus:ring-purple-300 font-medium rounded-lg text-sm px-5 py-2.5 mb-2 dark:bg-purple-600 dark:hover:bg-purple-700 dark:focus:ring-purple-900"
+          type="button"
+          onclick="displayNumber('*')"
+        >
+          X
+        </button>
+
+        <button
+          class="shadow-lg shadow-purple-500/50 dark:shadow-lg dark:shadow-purple-800/80 focus:outline-none text-white bg-purple-700 hover:bg-purple-800 focus:ring-4 focus:ring-purple-300 font-medium rounded-lg text-sm px-5 py-2.5 mb-2 dark:bg-purple-600 dark:hover:bg-purple-700 dark:focus:ring-purple-900"
+          type="button"
+          onclick="displayNumber(1)"
+        >
+          1
+        </button>
+        <button
+          class="shadow-lg shadow-purple-500/50 dark:shadow-lg dark:shadow-purple-800/80 focus:outline-none text-white bg-purple-700 hover:bg-purple-800 focus:ring-4 focus:ring-purple-300 font-medium rounded-lg text-sm px-5 py-2.5 mb-2 dark:bg-purple-600 dark:hover:bg-purple-700 dark:focus:ring-purple-900"
+          type="button"
+          onclick="displayNumber(2)"
+        >
+          2
+        </button>
+        <button
+          class="shadow-lg shadow-purple-500/50 dark:shadow-lg dark:shadow-purple-800/80 focus:outline-none text-white bg-purple-700 hover:bg-purple-800 focus:ring-4 focus:ring-purple-300 font-medium rounded-lg text-sm px-5 py-2.5 mb-2 dark:bg-purple-600 dark:hover:bg-purple-700 dark:focus:ring-purple-900"
+          type="button"
+          onclick="displayNumber(3)"
+        >
+          3
+        </button>
+        <button
+          class="shadow-lg shadow-purple-500/50 dark:shadow-lg dark:shadow-purple-800/80 focus:outline-none text-white bg-purple-700 hover:bg-purple-800 focus:ring-4 focus:ring-purple-300 font-medium rounded-lg text-sm px-5 py-2.5 mb-2 dark:bg-purple-600 dark:hover:bg-purple-700 dark:focus:ring-purple-900"
+          type="button"
+          onclick="displayNumber('/')"
+        >
+          /
+        </button>
+
+        <button
+          class="shadow-lg shadow-purple-500/50 dark:shadow-lg dark:shadow-purple-800/80 focus:outline-none text-white bg-purple-700 hover:bg-purple-800 focus:ring-4 focus:ring-purple-300 font-medium rounded-lg text-sm px-5 py-2.5 mb-2 dark:bg-purple-600 dark:hover:bg-purple-700 dark:focus:ring-purple-900"
+          type="button"
+          onclick="displayNumber(0)"
+        >
+          0
+        </button>
+        <button
+          type="button"
+          class="shadow-lg shadow-purple-500/50 dark:shadow-lg dark:shadow-purple-800/80 focus:outline-none text-white bg-purple-700 hover:bg-purple-800 focus:ring-4 focus:ring-purple-300 font-medium rounded-lg text-sm px-5 py-2.5 mb-2 dark:bg-purple-600 dark:hover:bg-purple-700 dark:focus:ring-purple-900"
+          onclick="displayNumber('.')"
+        >
+          .
+        </button>
+        <button
+          class="shadow-lg shadow-purple-500/50 dark:shadow-lg dark:shadow-purple-800/80 col-span-2 focus:outline-none text-white bg-purple-700 hover:bg-purple-800 focus:ring-4 focus:ring-purple-300 font-medium rounded-lg text-sm px-5 py-2.5 mb-2 dark:bg-purple-600 dark:hover:bg-purple-700 dark:focus:ring-purple-900"
+          type="button"
+          onclick="calculation()"
+        >
+          =
+        </button>
+      </div>
+    </div>
+  </body>
+</html>
